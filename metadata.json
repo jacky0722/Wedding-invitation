@@ -1,0 +1,6 @@
+{
+  "name": "韓系簡約婚禮邀請函",
+  "description": "具有韓系純淨清新質感的線上婚禮邀請函，支援自訂相片圖說、即時文字資訊修改、Google 表單出席調查串接與交通指引地圖功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
